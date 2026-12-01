@@ -15,9 +15,11 @@ No profitable, executable strategy is established. Live orders remain off; this 
 - The precommitted Nov. 8 daily-rain CLI screen remains unscored: exact city rules could not be retrieved, so no L2 files or NWS date-specific reports were downloaded. Search-rendered weather quote/context fields are quarantined.
 - A metadata-first Salesforce EPS release-timing lead exists for Dec. 2. Salesforce IR announced Q3 FY2027 results after market close and a 5 p.m. ET webcast. The exact Polymarket rules/public book access remain unverified; incidental page quote/volume/context fields are quarantined. No book capture or order was made.
 - A delegated CPI metadata pass loaded protected-window rows before filtering. Its CPI catalog-derived results are quarantined.
+- **New source-only lead: Supreme Court oral-argument transcripts.** Hypothesis: transcript-only features from official same-day oral-argument transcripts may improve affirm/reverse probability calibration over issue/justice base rates. SCOTUS provides transcripts from October 2006 and opinions from October 1991; academic work has modeled justice questions. This is source feasibility only: no matching Polymarket contract, exact resolution rule, liquidity, or net edge has been verified. Proposed fast falsifier: freeze transcript-only features and a chronological train/validation split; compare out-of-time Brier score and log loss to a simple issue/justice baseline. Then inspect only contracts whose exact resolution maps cleanly to the model target; exclude mootness, procedural dispositions, split/no-majority decisions, and ambiguous remedies. References: [SCOTUS transcript availability](https://www.supremecourt.gov/oral_arguments/availabilityoforalargumenttranscripts.aspx), [SCOTUS FAQ/archive](https://www.supremecourt.gov/about/faq_documents.aspx), and [Dickinson 2023](https://arxiv.org/abs/2306.05373).
 
 ## Next actions
 
 1. Generate distinct candidates outside protected inputs and test them under frozen no-order protocols.
 2. For the rain and Salesforce leads, proceed only after exact rules and data access gates pass; otherwise record them as unscored/missed.
-3. Never place live orders or alter the $3 loss halt without explicit authorization.
+3. For the Supreme Court lead, first build a source-only chronological dataset and falsify against a simple base-rate model. Market-specific checks come later and only on cleanly mapped contracts.
+4. Never place live orders or alter the $3 loss halt without explicit authorization.
