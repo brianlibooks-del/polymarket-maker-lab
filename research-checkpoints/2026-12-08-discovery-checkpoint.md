@@ -168,3 +168,10 @@ The 2018–2024 nflverse schedule/results archive is now available as a filtered
 
 A recent preprint, [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517), reports 125,095 executable windows in a June 23–August 3, 2026 full-depth capture; among fully settled portfolios it estimates 2.2% guaranteed profit on $113.7M of committed capital after fees. This is an external paper result, not evidence for our engine or a reproducible current edge. Its own one-second-delay sensitivity reports 54% full fills and 22% of delayed orders losing at resolution because multi-leg execution can become unbalanced. A prior local 1-share buy-complete-set screen failed its venue minimum; a separately precommitted sell-basket variant is now being tested with minimum-size, synchronized depth, fee, delay, and partial-fill constraints. It will not reuse the quarantined prior book snapshot, access accounts, or place orders. The existing $3 halt and live-off state are unchanged.
 
+
+
+
+## Clean FEC source-feasibility reattempt — 2026-12-08
+
+A new precommit was frozen before FEC data access. The official presidential-reports page loads rows from OpenFEC, but the bounded report endpoint returned 403 with the public key embedded in that page; earlier DEMO_KEY probes later returned 429. Current candidate/committee metadata cannot reconstruct each cutoff's active denominator. Zero of ten party-cycle observations met the precommitted as-of filing/committee requirements, so no historical score and no Gamma query were run. This is an access/denominator no-go, not evidence for or against the signal. Local result: `research_platform/analysis/20261208_fec_fundraising_nomination_clean/FEASIBILITY_REPORT.md` (SHA-256 `8b1a9dfced2727571a666e32e1842b739ec454bd205c8c22b7df09eab676ddfc`).
+
