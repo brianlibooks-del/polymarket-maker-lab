@@ -145,3 +145,10 @@ Official Discord/API notices are platform-change evidence, not strategy edge. Pr
 
 The NFL Elo feasibility section's “no ... outcome” wording means no Polymarket settlement outcomes were queried. For the proposed historical forecast test, the full public nflverse `games.csv` was downloaded and a 2018–2024 regular-season subset was retained for row counts. The full file also contains 2026 rows and sportsbook-odds fields; it is quarantined at `/tmp/nflverse_games.csv` (SHA-256 `ec9f6cc92af02fd14e8e85440a15c1e0239b14025c4dcba9fe1c85d82f57e1c0`) and must not be reused for scoring or untouched-holdout claims. No 2026 outcomes or odds were intentionally analyzed; no Brier forecast was run. The download did not modify any existing holdout or capture file. Local integrity note: `research_platform/HOLDOUT_SCOPE_NOTE_20261118.md`.
 
+
+
+
+## NFL Elo implementation follow-up — 2026-12-08
+
+The 2018–2024 nflverse schedule/results archive is now available as a filtered local subset (1,855 regular-season rows; seasonal counts 256, 256, 256, 272, 271, 272, 272; the 2022 count reflects the canceled Bills–Bengals game). It has not been reconciled team-by-team to official standings. The frozen Elo specification simulates future win/loss outcomes only, but faithful NFL playoff qualification can depend on future score/touchdown tiebreakers. It specifies no scoreline generation law, so no faithful qualification probabilities or Brier score can be produced without changing the model. No alternative model was tested. See local `research_platform/cycles/20261208_nfl_playoff_futures_pointdiff/FOLLOWUP_IMPLEMENTATION_GATE.md`. The raw full-history source remains quarantined; do not use any 2026 rows or odds fields for validation.
+
