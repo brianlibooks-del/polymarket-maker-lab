@@ -1,0 +1,72 @@
+{
+  "snapshot_as_of_utc": "2026-12-08T18:57:14Z",
+  "observation_window_utc": {
+    "start_inclusive": "2026-11-21T00:00:00Z",
+    "end_inclusive": "2027-01-31T23:59:59Z"
+  },
+  "scope": "Regular-season Weeks 11-18 only; future postseason matchups/kickoffs are not announced and must be appended when official.",
+  "complete_final_denominator": false,
+  "counts": {
+    "rows": 121,
+    "missed_no_backfill": 42,
+    "future_fixed_kickoff": 55,
+    "future_kickoff_tbd": 24
+  },
+  "unresolved": [
+    "24 regular-season games have date/time TBD",
+    "postseason matchups/kickoffs not yet announced",
+    "all Polymarket market mappings/rule hashes remain unreviewed"
+  ],
+  "sources": [
+    {
+      "url": "https://media.nfl.com/content/dam/communications/football-communications/2026/news/05%2014%2026%20-%202026%20NFL%20Schedule%20-%20By%20Week.pdf",
+      "captured_at_utc": "2026-12-08T18:51:22.343096+00:00",
+      "sha256": "87f702cf6ef1371fd9cb4b19acb70556576486123d01bdb4d9d1be2c348636f5",
+      "file": "raw/nfl_2026_schedule_release.pdf"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+      "captured_at_utc": "2026-12-08T18:51:22.567926+00:00",
+      "sha256": "439714859bce3f4d507734ba416e92620b88df67a6e33e05d626f7b5cfe42552",
+      "file": "raw/nfl_week14.html"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "captured_at_utc": "2026-12-08T18:51:22.856820+00:00",
+      "sha256": "e9c4a2f12be2f4bb2021120320ceba45c5f898cb3cc079e74cb5c5590da8d215",
+      "file": "raw/nfl_week15.html"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-16",
+      "captured_at_utc": "2026-12-08T18:51:23.135769+00:00",
+      "sha256": "4a200bb9e7d76c86c96fd8c4f9c389f2b2a1c38f3ba1a0ea6402aa7865d2a949",
+      "file": "raw/nfl_week16.html"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-17",
+      "captured_at_utc": "2026-12-08T18:51:23.414811+00:00",
+      "sha256": "aed4650a1d0e53c1e401e31ef5ed3b2ed5624d1d101a465a5c233218df73b756",
+      "file": "raw/nfl_week17.html"
+    },
+    {
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-18",
+      "captured_at_utc": "2026-12-08T18:51:23.710424+00:00",
+      "sha256": "2e55cc1c3770b757e904bea84229112065f64faa0021f10c334977b8cb6d1fd0",
+      "file": "raw/nfl_week18.html"
+    },
+    {
+      "file": "raw/nfl_chiefs_bengals_schedule_change.html",
+      "url": "https://media.nfl.com/news-and-releases/week-14-schedule-change--chiefs-bengals-to-1-p-m--et",
+      "captured_at_utc": "2026-12-08T18:57:14Z",
+      "sha256": "84d82254cf37ff73fc342bd61e0de101a2ce061258d53c1f3dd75c6e1fde062c"
+    }
+  ],
+  "jsonl_file": "SCHEDULE_DENOMINATOR_SNAPSHOT_20261208.jsonl",
+  "jsonl_sha256": "a60bb30e7e065867a19e316f9165b036540abe5ce18f83afee6b2b295e6d24bb",
+  "compact_csv_file": "SCHEDULE_DENOMINATOR_SNAPSHOT_20261208.csv",
+  "compact_csv_sha256": "9a73d69c68c06efb2bc244a621081602feda53948cf95959714f6bc3da756eb8",
+  "market_data_accessed": false,
+  "outcomes_accessed": false,
+  "account_or_order_accessed": false,
+  "orders_placed": false
+}
