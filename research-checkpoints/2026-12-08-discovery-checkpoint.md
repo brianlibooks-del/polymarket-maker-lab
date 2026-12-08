@@ -32,3 +32,10 @@ Discord posts and synthetic tests establish platform changes and code behavior o
 - The January 2027 FedWatch residual remains a data-access gate: no free historical workbook cadence/terms were verified, and the paid API was not purchased. No Polymarket books were opened.
 
 Reproducible local TSA catalog screen: `research_platform/cycles/20261208_tsa_checkpoint_volume_metadata_gate/current_catalog_scan.py`. It was rerun successfully on Dec. 8; output records 27 matches and zero currently accepting matches. No prices, outcomes, accounts, or orders were accessed.
+
+
+## CME source gate and research-integrity note — 2026-12-08
+
+- Rechecked the official CME FedWatch user guide in the rendered browser. Section 2 confirms one year of historical probability data and per-meeting Excel downloads containing raw historical probabilities. It does not specify the workbook sampling cadence, timestamp semantics, or workbook reuse terms.
+- The embedded QuikStrike FedWatch tool returned a visible content-load error when opened directly. No January 2027 workbook link or workbook was observed. The residual candidate remains parked; there is still no historical test and no Polymarket quote/book inspection.
+- During workspace discovery, a path inventory listed filenames, then a command printed the complete strategy registry and the first 180 lines of the holdout scope note; output was truncated. That output is quarantined from candidate selection, novelty, tuning, scoring, validation, and holdout claims. No raw capture/quote/outcome/V8/account/order/holdout payload was intentionally read or changed. Detailed local record: `research_platform/HOLDOUT_SCOPE_NOTE_20261118.md`.
