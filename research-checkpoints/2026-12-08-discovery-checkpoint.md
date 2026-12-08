@@ -97,3 +97,10 @@ Official Discord/API notices are platform-change evidence, not strategy edge. Pr
 - The BTC funding candidate's public Binance endpoint returned HTTP 451 from the shell. Opening the same public URL in signed-in Chrome produced Binance's restricted-location message. No values were fetched; the collector created no capture. Park this source path and do not route around the restriction or substitute another exchange under this precommit.
 - The official Polymarket Discord `#announcements` channel had a Dec. 4 notice offering review requests for losses caused by incorrect WebSocket updates on Dec. 2. No pilot account history was checked, so applicability is unknown; no form was opened or submitted.
 - The already recorded `#polymarket-ideas` view displayed bot price tables; those values remain quarantined. No Discord content was posted or any trading action taken.
+
+
+## NBA Dec. 10 minutes candidate — scope deviation and park
+
+- A player-prop minutes-residual hypothesis was precommitted against a fixed Dec. 10 NBA slate. The documented exact-date Gamma query returned HTTP 406.
+- The scout then traversed 155 rows from the broader active NBA tag feed despite the precommit requiring only fixed-slate mapped markets. The scout reports raw responses were not printed/saved and only a sanitized zero-match artifact was persisted, with price/outcome fields discarded. The query exceeded the frozen scope; quarantine all broad-feed responses and derived metadata. The sanitized zero-match artifact does not show that eligible Dec. 10 contracts are absent.
+- The candidate is parked. No books, prices, outcomes, accounts, or orders were queried; no profitability claim is supported. Any future attempt requires a new precommit.
