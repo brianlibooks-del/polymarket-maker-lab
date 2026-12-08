@@ -59,3 +59,10 @@ Reproducible local TSA catalog screen: `research_platform/cycles/20261208_tsa_ch
 ## Operational context
 
 Official Discord/API notices are platform-change evidence, not strategy edge. Protocol V2 needs version-aware IDs and ExchangeV3/approval/balance handling; see the official [V2 overview](https://docs.polymarket.com/migrate/polymarket-v2/overview) and [API integration guide](https://docs.polymarket.com/migrate/polymarket-v2/api-integrations). The [market clarification API](https://docs.polymarket.com/changelog/predictions) is useful for rules and operational gating. Current discovery has not established an executable profitable strategy. Live orders stay off under the existing loss halt.
+
+
+## Live-engine offline recheck — 2026-12-08
+
+- In the intended local Python 3.11 test venv, `test_safety_controls.py` passed **52/52**, `verify_safety_profile.py` passed **337/337**, `preflight_order.py` passed **9/9**, and `py_compile` passed for the engine, monitor, and safety tooling.
+- The preflight reported **NO ORDER POSTED** and made no network or authenticated CLOB call. This verifies local mocked safety behavior only.
+- Known blockers remain: V1-only order support (V2 markets stay fail-closed), account-wide inventory coverage is not proven, prior $3 loss halt remains in force, and remote source/config/account parity was not inspected. Live orders remain off; no restart or halt reset is justified.
