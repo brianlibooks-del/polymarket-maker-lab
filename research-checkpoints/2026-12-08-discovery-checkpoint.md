@@ -152,3 +152,12 @@ The NFL Elo feasibility section's “no ... outcome” wording means no Polymark
 
 The 2018–2024 nflverse schedule/results archive is now available as a filtered local subset (1,855 regular-season rows; seasonal counts 256, 256, 256, 272, 271, 272, 272; the 2022 count reflects the canceled Bills–Bengals game). It has not been reconciled team-by-team to official standings. The frozen Elo specification simulates future win/loss outcomes only, but faithful NFL playoff qualification can depend on future score/touchdown tiebreakers. It specifies no scoreline generation law, so no faithful qualification probabilities or Brier score can be produced without changing the model. No alternative model was tested. See local `research_platform/cycles/20261208_nfl_playoff_futures_pointdiff/FOLLOWUP_IMPLEMENTATION_GATE.md`. The raw full-history source remains quarantined; do not use any 2026 rows or odds fields for validation.
 
+
+
+
+## Cross-venue and FEC candidate gates — 2026-12-08
+
+- **NFL cross-venue arb (Vikings–Patriots, Dec. 10):** one bounded price-blind Polymarket Gamma search did not surface the exact matchup. Kalshi metadata did surface its event. Without a Polymarket counterpart, no settlement match or price comparison was possible. No orderbooks/prices/fees/accounts/orders were queried. Bounded no-go only. Local artifacts: `research_platform/cycles/20261208_crossvenue_nfl_vikings_patriots/PRECOMMIT.md`, `GATE_RESULT.md`.
+- **FEC fundraising → 2028 nominee:** the scout queried Gamma before running its precommitted historical FEC test, reversing the required sequence. Quarantine the complete query output and derived event metadata; do not reuse it. No FEC data or model score was produced, so there is no candidate result. Local artifacts: `research_platform/analysis/20261208_fec_fundraising_nomination/PRECOMMIT.md`, `REPORT.md`.
+- Neither screen shows an edge or justifies live testing. No orders were placed; live trading remains off.
+
