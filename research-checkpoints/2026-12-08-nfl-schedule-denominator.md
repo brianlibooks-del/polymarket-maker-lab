@@ -19,15 +19,15 @@ This is not the final denominator for the full observation window. The 24 TBD re
 
 The snapshot is an input census only, not a replacement for the frozen runner manifest or final scorer denominator. Keep schedule changes append-only and preserve each missed slot.
 
-## Reproduction
+## Local reproduction
 
-Run on macOS with Swift/PDFKit and Python 3:
+In the local workspace, regenerate on macOS with Swift/PDFKit and Python 3:
 
 ```sh
 python3 build_schedule_denominator_snapshot.py
 ```
 
-The builder verifies every captured source against its manifest, extracts Weeks 11–13 from PDF pages 11–13, parses NFL.com Week 14–18 game cards, and asserts 121 rows with status counts 42/55/24. Outputs:
+The local builder verifies every captured source against its manifest, extracts Weeks 11–13 from PDF pages 11–13, parses NFL.com Week 14–18 game cards, and asserts 121 rows with status counts 42/55/24. The compact CSV, manifest, and this report are published here. The builder and captured raw source files remain in the local workspace; the GitHub copy is not self-reproducing without retrieving the source URLs and checking their hashes against the manifest. Local outputs:
 
 - `SCHEDULE_DENOMINATOR_SNAPSHOT_20261208.jsonl`
 - `SCHEDULE_DENOMINATOR_SNAPSHOT_20261208.csv` (compact checkpoint copy)
