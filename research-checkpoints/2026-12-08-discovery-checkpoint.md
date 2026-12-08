@@ -138,3 +138,10 @@ Official Discord/API notices are platform-change evidence, not strategy edge. Pr
 - This model is distinct from the earlier NFL playoff logical-pair work, but it is not a new market family. Local artifacts: `research_platform/cycles/20261208_nfl_playoff_futures_pointdiff/PRECOMMIT.md` and `REPORT.md` (SHA-256 `15592f5503d45ac47b4c32221cf4e590cc55c3f5a81da50565228cf95d16c140`).
 - No price/book/outcome/account/order calls beyond the bounded metadata gate; no live action or holdout changes.
 
+
+
+
+## Correction: NFL public data download scope — 2026-12-08
+
+The NFL Elo feasibility section's “no ... outcome” wording means no Polymarket settlement outcomes were queried. For the proposed historical forecast test, the full public nflverse `games.csv` was downloaded and a 2018–2024 regular-season subset was retained for row counts. The full file also contains 2026 rows and sportsbook-odds fields; it is quarantined at `/tmp/nflverse_games.csv` (SHA-256 `ec9f6cc92af02fd14e8e85440a15c1e0239b14025c4dcba9fe1c85d82f57e1c0`) and must not be reused for scoring or untouched-holdout claims. No 2026 outcomes or odds were intentionally analyzed; no Brier forecast was run. The download did not modify any existing holdout or capture file. Local integrity note: `research_platform/HOLDOUT_SCOPE_NOTE_20261118.md`.
+
