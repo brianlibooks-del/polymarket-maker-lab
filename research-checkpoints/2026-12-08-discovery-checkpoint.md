@@ -66,3 +66,10 @@ Official Discord/API notices are platform-change evidence, not strategy edge. Pr
 - In the intended local Python 3.11 test venv, `test_safety_controls.py` passed **52/52**, `verify_safety_profile.py` passed **337/337**, `preflight_order.py` passed **9/9**, and `py_compile` passed for the engine, monitor, and safety tooling.
 - The preflight reported **NO ORDER POSTED** and made no network or authenticated CLOB call. This verifies local mocked safety behavior only.
 - Known blockers remain: V1-only order support (V2 markets stay fail-closed), account-wide inventory coverage is not proven, prior $3 loss halt remains in force, and remote source/config/account parity was not inspected. Live orders remain off; no restart or halt reset is justified.
+
+
+## Engine startup inventory gate — 2026-12-08
+
+- Local monitored startup now fails closed unless account-wide inventory scope has been verified; the engine defaults this flag to false, and no production code currently sets it true. This closes the path where an empty local portfolio could be mistaken for proof of an empty wallet. The flag is a blocker, not an inventory proof or authorization.
+- Local Python 3.11 safety unit suite passes **53/53**, including the new regression. The $3 loss halt remains unchanged; no account, VPS, service, or authenticated endpoint was checked, and no orders were placed.
+- Remaining work: implement and independently review a complete wallet/token enumerator (including inactive and resolved/unredeemed positions), plus dual V1/V2 order/balance/fill/fee/settlement support. Live starts remain blocked.
