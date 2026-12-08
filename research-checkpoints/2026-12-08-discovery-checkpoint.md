@@ -161,3 +161,10 @@ The 2018–2024 nflverse schedule/results archive is now available as a filtered
 - **FEC fundraising → 2028 nominee:** the scout queried Gamma before running its precommitted historical FEC test, reversing the required sequence. Quarantine the complete query output and derived event metadata; do not reuse it. No FEC data or model score was produced, so there is no candidate result. Local artifacts: `research_platform/analysis/20261208_fec_fundraising_nomination/PRECOMMIT.md`, `REPORT.md`.
 - Neither screen shows an edge or justifies live testing. No orders were placed; live trading remains off.
 
+
+
+
+## External paper lead: negative-risk sell baskets — 2026-12-08
+
+A recent preprint, [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517), reports 125,095 executable windows in a June 23–August 3, 2026 full-depth capture; among fully settled portfolios it estimates 2.2% guaranteed profit on $113.7M of committed capital after fees. This is an external paper result, not evidence for our engine or a reproducible current edge. Its own one-second-delay sensitivity reports 54% full fills and 22% of delayed orders losing at resolution because multi-leg execution can become unbalanced. A prior local 1-share buy-complete-set screen failed its venue minimum; a separately precommitted sell-basket variant is now being tested with minimum-size, synchronized depth, fee, delay, and partial-fill constraints. It will not reuse the quarantined prior book snapshot, access accounts, or place orders. The existing $3 halt and live-off state are unchanged.
+
