@@ -90,3 +90,10 @@ Official Discord/API notices are platform-change evidence, not strategy edge. Pr
 - A public Binance availability collector compiles, but direct API probing returned HTTP 451 from this environment. No funding values were fetched and no capture file was created. The candidate is paused; do not run a backtest using same-time final settlement rows or substitute another source without a new precommit.
 - Discord review used the user's already-signed-in Chrome session. Current checked API-announcement view showed the Nov. 24 clarification endpoint notice; status-alert view showed completed Nov. 24/27 maintenance. The ideas channel included bot-rendered live market price tables; the whole rendered view is quarantined from candidate selection, tuning, scoring, and validation. No messages were sent.
 - No candidate has credible executable net-profit evidence. Live orders remain off under the prior $3 loss halt.
+
+
+## Follow-up: source restriction and operational announcement — 2026-12-08
+
+- The BTC funding candidate's public Binance endpoint returned HTTP 451 from the shell. Opening the same public URL in signed-in Chrome produced Binance's restricted-location message. No values were fetched; the collector created no capture. Park this source path and do not route around the restriction or substitute another exchange under this precommit.
+- The official Polymarket Discord `#announcements` channel had a Dec. 4 notice offering review requests for losses caused by incorrect WebSocket updates on Dec. 2. No pilot account history was checked, so applicability is unknown; no form was opened or submitted.
+- The already recorded `#polymarket-ideas` view displayed bot price tables; those values remain quarantined. No Discord content was posted or any trading action taken.
