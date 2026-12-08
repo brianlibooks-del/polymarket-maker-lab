@@ -33,5 +33,5 @@ The builder verifies every captured source against its manifest, extracts Weeks 
 - `SCHEDULE_DENOMINATOR_SNAPSHOT_20261208.csv` (compact checkpoint copy)
 - `SCHEDULE_DENOMINATOR_SNAPSHOT_20261208_MANIFEST.json`
 
-Snapshot JSONL SHA-256: `a60bb30e7e065867a19e316f9165b036540abe5ce18f83afee6b2b295e6d24bb`.
-Compact CSV SHA-256: `9a73d69c68c06efb2bc244a621081602feda53948cf95959714f6bc3da756eb8`.
+Snapshot JSONL SHA-256: `bf967b9b273325554b4e49deb313e0bab60c3ed610acbdb07144dd27cbdd8f51`.
+Compact CSV SHA-256: `f7efb6c6651105289031706b27f8892a9493de46dc492b6b1941f75a966967a3`.
