@@ -128,3 +128,13 @@ Official Discord/API notices are platform-change evidence, not strategy edge. Pr
 - The signed-in Discord session is visible as `dogemama` in Polymarket Developers; no further authentication is needed. No messages were sent.
 - No live service/account state was checked or changed, no orders were placed, and no raw capture or holdout data was changed. These are bounded discovery results and a stale-snapshot audit, not evidence that an edge has or has not been validated.
 
+
+
+
+## NFL playoff Elo feasibility — 2026-12-08
+
+- A precommitted point-differential/Elo model targeted team-to-make-playoffs contracts for the 2026 NFL regular season. Bounded price-blind official Gamma search found 32 exact-team 2027 playoff contracts, 28 active/open/accepting. Exact Atlanta metadata showed 5-share minimum and fees enabled; no fee rate, prices, or books were queried.
+- The frozen 2018–2024 weekly backtest did not run: the dated game panel was not reconciled and no official-tiebreaker simulator was verified. A wins-only substitute would break the precommit. Therefore there is no denominator, Brier score, skill result, or executable edge claim. **Do not advance yet.**
+- This model is distinct from the earlier NFL playoff logical-pair work, but it is not a new market family. Local artifacts: `research_platform/cycles/20261208_nfl_playoff_futures_pointdiff/PRECOMMIT.md` and `REPORT.md` (SHA-256 `15592f5503d45ac47b4c32221cf4e590cc55c3f5a81da50565228cf95d16c140`).
+- No price/book/outcome/account/order calls beyond the bounded metadata gate; no live action or holdout changes.
+
