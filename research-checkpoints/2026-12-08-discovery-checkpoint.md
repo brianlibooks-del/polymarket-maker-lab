@@ -22,3 +22,13 @@ No candidate currently has credible executable net-profit evidence. Continue dis
 ## Evidence limits
 
 Discord posts and synthetic tests establish platform changes and code behavior only. They do not establish strategy profitability, current remote account inventory, or live-engine readiness.
+
+
+## Follow-up screen — 2026-12-08
+
+- The paginated public Gamma search for `TSA checkpoint travel passenger` returned 27 matches in six pages. A rules/status allowlist found 0 with `active=true`, `closed=false`, and `acceptingOrders=true`. The candidate remains parked; the query is bounded and does not prove no differently worded TSA listing exists.
+- A separate `TSA passengers December 2026` search returned 19 results. Inspecting their dates/rules showed the matching Dec. 2025 events (some closing in early 2026); stale API `active=true` flags coexisted with `closed=true`. Do not treat these as current markets.
+- The strongest positive-looking confirmed-H shadow scenario remains weak: frozen primary net PnL +$0.15 over 65 signals; all 18 latency/offset scenario confidence intervals span zero. A post-hoc 2¢ scenario was +$6.07 but turns negative at 2-second latency; inferred public-book fills are the key execution weakness.
+- The January 2027 FedWatch residual remains a data-access gate: no free historical workbook cadence/terms were verified, and the paid API was not purchased. No Polymarket books were opened.
+
+Reproducible local TSA catalog screen: `research_platform/cycles/20261208_tsa_checkpoint_volume_metadata_gate/current_catalog_scan.py`. It was rerun successfully on Dec. 8; output records 27 matches and zero currently accepting matches. No prices, outcomes, accounts, or orders were accessed.
