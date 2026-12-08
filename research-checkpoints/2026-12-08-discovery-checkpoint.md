@@ -1,0 +1,24 @@
+# Research checkpoint — 2026-12-08
+
+## What changed
+
+- Read the already signed-in Polymarket Discord channels. The Dec. 1 Protocol V2 notice says new crypto/finance/commodities/weather markets use V2 from Dec. 1 and major sports future games from Dec. 2; V1 markets remain V1. Integrators must route by the market's version and preserve both paths. Discord message: 1577388207576719562.
+- The Dec. 3 LFMP notice applies to new V2 soccer, tennis and esports markets from Dec. 14; exact start/void details were still forthcoming in the visible post. Discord message: 1578179305379471511.
+- The public `GET /market-clarifications` endpoint exposes clarification content, `clearBook`, state and timestamps. Treat a clarification as an operational rules/reconciliation gate, not an alpha signal. Discord message: 1574923666523693116.
+- The visible `#status-alerts` history ended with completed CLOB/WebSocket maintenance on Nov. 27. No strategy signal or current incident was visible there.
+- Community discussion about WebSocket delay and trading performance was anecdotal and contradictory. No Discord post reviewed provided auditable fills, fees, or net PnL.
+
+## Candidate screen
+
+- **BTC TWAP60 favorite-offset maker:** local exploratory screen showed +$1.90 across 18 hypothetical fills; the 0.25-second sensitivity was -$0.56 and day blocks were mixed. This is same-archive proxy evidence, not OOS or realized fills. Do not promote.
+- **NFL underdog below 25¢:** a forward capture runner copy now fails closed on clarification lookup and routes outcome IDs by explicit Protocol version. The synthetic runner/helper/scorer suite passed 38 tests. This verifies code paths only, not game-market mapping, live data, fills, or strategy returns. The frozen runner and precommit remain unchanged.
+- **TSA checkpoint-volume lag:** a price-blind scan found 0 exact matching contracts in 314,123 archived metadata rows. No historical test is possible on that archive; a metadata-only current-catalog check would be needed before a separately frozen prospective observation.
+- **Signed-flow capture repair:** an offline durability prototype passed 20 synthetic cursor/durability tests. It is not wired to RPC, the production collector, metadata checks, or scoring; the failed Dec. 1 capture remains untouched.
+
+## Decision
+
+No candidate currently has credible executable net-profit evidence. Continue discovery and forward no-order capture where the frozen rules and source gates are satisfied. Preserve V8, all holdouts, original captures, and the prior $3 live-loss halt. Live orders remain unauthorized without a separate explicit instruction.
+
+## Evidence limits
+
+Discord posts and synthetic tests establish platform changes and code behavior only. They do not establish strategy profitability, current remote account inventory, or live-engine readiness.
