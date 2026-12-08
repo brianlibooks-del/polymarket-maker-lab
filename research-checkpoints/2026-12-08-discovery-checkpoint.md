@@ -73,3 +73,11 @@ Official Discord/API notices are platform-change evidence, not strategy edge. Pr
 - Local monitored startup now fails closed unless account-wide inventory scope has been verified; the engine defaults this flag to false, and no production code currently sets it true. This closes the path where an empty local portfolio could be mistaken for proof of an empty wallet. The flag is a blocker, not an inventory proof or authorization.
 - Local Python 3.11 safety unit suite passes **53/53**, including the new regression. The $3 loss halt remains unchanged; no account, VPS, service, or authenticated endpoint was checked, and no orders were placed.
 - Remaining work: implement and independently review a complete wallet/token enumerator (including inactive and resolved/unredeemed positions), plus dual V1/V2 order/balance/fill/fee/settlement support. Live starts remain blocked.
+
+
+## CPI bracket forecast candidate — 2026-12-08
+
+- An independent scout precommitted a Cleveland Fed headline CPI month-over-month nowcast distribution for BLS first-release 0.1-point brackets. Its public Gamma metadata screen reported 10 accepting V1 NegRisk markets, $5 minimum notional and taker-fee metadata; no CLOB books/prices, accounts, or orders were queried.
+- The historical screen did not complete. Its unfiltered Cleveland Fed chart download contained 162 chart entries, and the parser walked every row before stopping on a coverage mismatch. Quarantine the full response and parsed rows; October 2026 CPI belongs to the protected Nov. 13–20 window. The precommit is amended to exclude that period, but the current source cannot provide an evidenced date-constrained immutable vintage. The local screen now fails closed and was verified to stop before another request.
+- **Status: parked.** No calibration, quote edge, or profitability result exists. Do not reuse the quarantined source or target-release nowcast. The official source documents daily nowcasts and historical sequences, but does not promise immutable as-issued vintages: [Cleveland Fed nowcasting page](https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting).
+- The live engine's account-wide inventory gate is locally fail-closed by default; no production path establishes verification. The $3 loss halt stays unchanged, live orders stay off, and nothing was deployed.
