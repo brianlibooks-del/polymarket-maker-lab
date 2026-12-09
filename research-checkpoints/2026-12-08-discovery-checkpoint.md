@@ -240,3 +240,11 @@ No Discord messages were sent. No account/order data or prices were accessed. Th
 ## PGA-to-Best-Picture source gate — 2026-12-09 UTC
 
 - A frozen PGA Darryl F. Zanuck winner → 2027 Academy Best Picture signal found an active price-blind Oscars 2027 event, but the PGA's official year-level archive currently exposes only 2021–2026 results; the precommitted 2000–2025 historical test cannot be completed from primary sources. The Academy nominee database is complete through the 2025 ceremony. Stopped before exact market rules or prices/books; do not substitute secondary winner lists or change the split. Result: untested/source-gate no-go, not evidence for or against predictive ability. Local artifacts: `research_platform/cycles/20261209_pga_best_picture_signal/PRECOMMIT.md`, `RESULT.md` (SHA-256 `9502a0e3c1ac7ddd4f637006aab9802f1352fa0c11d24ddc7c31091c9607a201`). No account/order calls or orders.
+
+
+## Holding-reward Republican nominee carry — 2026-12-09 UTC
+
+- The exact official Republican Presidential Nominee 2028 event appears on Polymarket’s [eligible Holding Rewards event list](https://help.polymarket.com/en/articles/13364459-holding-rewards). Price-blind Gamma metadata contained 128 markets, 44 active/open/accepting; those 44 show binary Yes/No rules, V1/NegRisk metadata, 5-share minimums, and a 5% taker fee schedule.
+- The official [market-clarifications endpoint](https://docs.polymarket.com/api-reference/markets/list-market-clarifications) returned four records for the event, all `success` with `clearBook=true`. The frozen precommit treats any clarification/clear-book record as a stop pending a new precommit. **No-go before books or prices**; no carry return or profitability claim.
+- The official [Dec. 9 changelog](https://docs.polymarket.com/changelog/predictions) says Holding Rewards rose from 3.25% to 5% annualized at 00:00 UTC on Dec. 9 and remains variable. This program rate does not change the clarification gate or establish guaranteed profit.
+- Local evidence: `research_platform/cycles/20261209_holding_reward_rep_nominee_carry/RESULT.md`, `PRECOMMIT.md`, and allowlisted metadata/clarification projections. No account/order calls or orders. The $3 live-loss halt remains in force; live orders remain off; V8, captures, and holdouts are untouched.
