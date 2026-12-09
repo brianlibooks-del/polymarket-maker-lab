@@ -193,3 +193,8 @@ A new precommit was frozen before FEC data access. The official presidential-rep
 - **UFC bookmaker value:** 13 Polymarket UFC 335 moneyline matchups matched the official card. Oddschecker did not expose named bookmaker rows with quote timestamps, so no independent odds qualified under the frozen source gate; no CLOB books or edge calculations. Bounded source-quality no-go. Report: `research_platform/cycles/20261208_ufc_bookmaker_value/REPORT.md` (SHA-256 `f8f5a574bfc0a5abab7b5c63a579ef8b2c39acb5cc3db014044b1241bb8d89e3`).
 - **New candidate underway:** public Chainlink reference price versus short-horizon Polymarket BTC Up/Down near-expiry pricing; metadata/source gate and precommit precede any price capture. This is distinct from the parked exchange-funding hypothesis.
 - No edge has met repeatable executable net-profit criteria. All experiments remain public-data/no-order research; live orders remain off under the existing $3 loss halt.
+
+
+### Perplexity capture audit clarification
+
+Post-run review found no tick_size_change frames and no parser errors; the fee/depth scorer had 299 delayed states, zero depth rejects, and no qualifying delayed state. The report supports a bounded delayed-state no-signal result, not a full source-trigger-to-fill backtest. The final report stores hashes for raw, normalized, sampled, and status files; the local audit note is `research_platform/cycles/20261208_neg_risk_perplexity_sell_basket/INTEGRITY_AUDIT.md` (SHA-256 `9914906fa78f09bffd24750c1111c0b58f1905e6d57d3f6f9f2e51bddb13ffd3`).
