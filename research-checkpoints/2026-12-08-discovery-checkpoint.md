@@ -198,3 +198,16 @@ A new precommit was frozen before FEC data access. The official presidential-rep
 ### Perplexity capture audit clarification
 
 Post-run review found no tick_size_change frames and no parser errors; the fee/depth scorer had 299 delayed states, zero depth rejects, and no qualifying delayed state. The report supports a bounded delayed-state no-signal result, not a full source-trigger-to-fill backtest. The final report stores hashes for raw, normalized, sampled, and status files; the local audit note is `research_platform/cycles/20261208_neg_risk_perplexity_sell_basket/INTEGRITY_AUDIT.md` (SHA-256 `9914906fa78f09bffd24750c1111c0b58f1905e6d57d3f6f9f2e51bddb13ffd3`).
+
+
+## Official Discord refresh — 2026-12-08
+
+- The signed-in official #clarifications feed posted eight GPT release-market rule updates today removing the phrase “or an Astra-branded release meeting these criteria.” These are outcome-scope changes; do not model those markets using the prior language.
+- The same feed posted a US–Iran ceasefire-market dispute notice: a team clarification, if any, was scheduled for 5:00 PM ET on Dec. 8, with the book to be cleared then regardless. At 2:00 PM ET the official follow-up said the review-window sources did not establish a qualifying military action by the market deadline. This is a market-specific rules/resolution update, not a reusable signal.
+- #announcements: Holding Rewards rise from 3.25% to 5% annualized on eligible markets from Dec. 9 at 00:00 UTC; rate can change. The Dec. 3 notice still says LFMP begins Dec. 14 for newly created V2 soccer, tennis, and esports markets; exact cutover details were not in that visible post.
+- #announcements also reiterates Protocol V2 routing: newly created crypto/finance/commodities/weather markets from Dec. 1, and major sports future-game markets from Dec. 2, are V2; existing V1 markets stay V1.
+- #api-announcements latest visible API change remains the Nov. 24 public Gamma `GET /market-clarifications` endpoint; fields include `clearBook`, transaction timestamp/hash, and state. The Oct. 28 experimental WebSocket rewrite remains explicitly beta/limited-scale (10 connections per channel per IP in that notice), not a production guarantee.
+- #market-updates most recent visible items through Dec. 2 are refund notices for affected markets. #status-alerts history visible here ended with completed Nov. 27 CLOB/WebSocket maintenance; this is not a live status check.
+- BTC near-expiry scout follow-up: candidate duplicated the previously rejected TWAP terminal-probability study and was retired before price/book access; no new capture. This supersedes the earlier “underway” note above.
+
+No Discord messages were sent. No account/order data or prices were accessed. These notices identify integration and resolution risks; they do not establish an alpha edge. Preserve the V1/V2 fail-closed engine behavior and keep live orders off.
